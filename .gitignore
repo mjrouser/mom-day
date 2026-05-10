@@ -1,0 +1,9 @@
+# Original photos at repo root (the JPGs in img/ are what the site uses)
+/*.HEIC
+/IMG_9274.JPG
+
+# macOS
+.DS_Store
+
+# Local tooling
+.claude/
